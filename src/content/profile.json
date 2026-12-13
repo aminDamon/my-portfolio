@@ -176,7 +176,8 @@
         { "label": "Website", "href": "https://damonix-site-beta.vercel.app/" }
       ],
       "repo": "",
-      "hue": "#7c5cff"
+      "hue": "#7c5cff",
+      "cover": "/uploads/projects/damonix-logo.svg"
     }
   ],
   "toolbox": [
