@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowUp, ArrowUpRight, Copy } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Copy, Github, Linkedin, Send, Instagram, Link as LinkIcon } from "lucide-react";
 import type { Dictionary } from "@/content/types";
 import { scrollToTarget } from "@/lib/lenis";
 import Magnetic from "@/components/ui/Magnetic";
@@ -9,6 +9,13 @@ import Marquee from "@/components/ui/Marquee";
 import Reveal from "@/components/ui/Reveal";
 import SectionLabel from "@/components/ui/SectionLabel";
 import SplitReveal from "@/components/ui/SplitReveal";
+
+const SOCIAL_ICONS: Record<string, typeof Github> = {
+  GitHub: Github,
+  LinkedIn: Linkedin,
+  Telegram: Send,
+  Instagram: Instagram,
+};
 
 function Clock({ label }: { label: string }) {
   const [time, setTime] = useState<string | null>(null);
@@ -121,21 +128,27 @@ export default function Contact({ dict }: { dict: Dictionary }) {
         )}
 
         {socials.length > 0 && (
-          <ul className="mt-12 flex flex-wrap gap-x-10 gap-y-3">
-            {socials.map((social) => (
-              <li key={social.label}>
-                <a
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="hover"
-                  className="link-line inline-flex items-center gap-2 font-mono text-[12px] uppercase tracking-[0.2em] text-bone/80 hover:text-bone"
-                >
-                  {social.label}
-                  <ArrowUpRight className="size-3.5 rtl:-scale-x-100" />
-                </a>
-              </li>
-            ))}
+          <ul className="mt-12 flex flex-wrap gap-4">
+            {socials.map((social) => {
+              const Icon = SOCIAL_ICONS[social.label] ?? LinkIcon;
+              return (
+                <li key={social.label}>
+                  <Magnetic strength={0.15}>
+                    <a
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-cursor="hover"
+                      className="group flex items-center gap-3 rounded-full border border-line px-6 py-3.5 font-mono text-[13px] font-semibold uppercase tracking-[0.18em] text-bone transition-colors hover:border-accent hover:bg-accent hover:text-ink"
+                    >
+                      <Icon className="size-5" />
+                      {social.label}
+                      <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:rotate-45 rtl:-scale-x-100" />
+                    </a>
+                  </Magnetic>
+                </li>
+              );
+            })}
           </ul>
         )}
       </div>
