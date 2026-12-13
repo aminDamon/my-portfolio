@@ -1,0 +1,226 @@
+{
+  "updatedAt": "2026-12-13T01:45:33.616Z",
+  "identity": {
+    "name": {
+      "en": "Amin Hadi",
+      "fa": "امین هادی"
+    },
+    "email": "amin.liver82@gmail.com",
+    "phone": "+989377751607",
+    "location": {
+      "en": "Iran",
+      "fa": "ایران"
+    },
+    "roles": {
+      "en": [
+        "Full-Stack Developer",
+        "DevOps Engineer",
+        "Network Security Specialist"
+      ],
+      "fa": [
+        "توسعه‌دهنده فول‌استک",
+        "مهندس دواپس",
+        "متخصص امنیت شبکه"
+      ]
+    },
+    "tagline": {
+      "en": "I build web applications, run them in production and develop software for network security.",
+      "fa": "برنامه‌های وب می‌سازم، آن‌ها را در محیط عملیاتی اجرا می‌کنم و برای امنیت شبکه نرم‌افزار توسعه می‌دهم."
+    },
+    "status": {
+      "en": "Open to remote work, contracts and full-time roles",
+      "fa": "آماده همکاری ریموت، پروژه‌ای و تمام‌وقت"
+    }
+  },
+  "about": {
+    "bio": {
+      "en": "My work spans the interfaces people use and the systems behind them. At Rasta Novin Raya I worked on tools for schools. At Safenet I developed network security software. On Tanab I combine full-stack development with deployment and technical SEO.",
+      "fa": "در رستا نوین رایا روی رابط کاربری سامانه‌های مدارس و در سیف‌نت روی نرم‌افزارهای امنیت شبکه کار کردم. در طناب، توسعه فول‌استک، استقرار و سئوی فنی را پیش می‌برم."
+    }
+  },
+  "certifications": [],
+  "socials": {},
+  "services": [
+    {
+      "title": {
+        "en": "Full-stack development",
+        "fa": "توسعه فول‌استک"
+      },
+      "description": {
+        "en": "Web interfaces for education and fitness platforms, with backend development on Tanab.",
+        "fa": "توسعه رابط کاربری سامانه‌های آموزشی و ورزشی و کار روی بک‌اند طناب."
+      },
+      "tags": [
+        "React",
+        "Next.js",
+        "Django"
+      ]
+    },
+    {
+      "title": {
+        "en": "Deployment & technical SEO",
+        "fa": "استقرار و سئوی فنی"
+      },
+      "description": {
+        "en": "Production deployment for Tanab and search indexing for its public pages.",
+        "fa": "استقرار طناب در محیط عملیاتی و کار روی نمایه‌سازی صفحات عمومی آن."
+      },
+      "tags": [
+        "Docker",
+        "Nginx",
+        "Sitemaps"
+      ]
+    },
+    {
+      "title": {
+        "en": "Network security software",
+        "fa": "نرم‌افزار امنیت شبکه"
+      },
+      "description": {
+        "en": "Development of network security tools, including vulnerability scanning software at Safenet.",
+        "fa": "توسعه ابزارهای امنیت شبکه از جمله نرم‌افزار اسکن آسیب‌پذیری در سیف‌نت."
+      },
+      "tags": [
+        "Network security",
+        "Vulnerability assessment"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": {
+        "en": "Tanab",
+        "fa": "طناب"
+      },
+      "category": {
+        "en": "Fitness coaching · Private client",
+        "fa": "مربیگری ورزشی · کارفرمای شخصی"
+      },
+      "description": {
+        "en": "Tanab helps coaches plan workouts and athletes follow them on the web or on Android. I developed features across the Next.js frontend and Django API, managed production deployments and continue to work on how search engines index the exercise library.",
+        "fa": "مربی‌ها در طناب از بانک حرکات برنامهٔ تمرینی می‌سازند و ورزشکارها برنامه‌شان را در وب یا اندروید دنبال می‌کنند. توسعهٔ قابلیت‌ها را از رابط کاربری Next.js تا API جنگو پیش بردم، مسئول استقرار بودم و همچنان روی سئوی فنی و نمایه‌سازی بانک حرکات کار می‌کنم."
+      },
+      "year": "2024",
+      "role": "Full-stack development, DevOps and technical SEO",
+      "tags": [
+        "Next.js",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "Nginx"
+      ],
+      "url": "https://tanab.app",
+      "links": [
+        { "label": "Web app", "href": "https://app.tanab.app" },
+        { "label": "Cafe Bazaar", "href": "https://cafebazaar.ir/app/com.tanab.app" },
+        { "label": "Myket", "href": "https://myket.ir/app/com.tanab.app" }
+      ],
+      "repo": "",
+      "hue": "#ff5a1f",
+      "cover": "/uploads/projects/tanab-app-cover.png"
+    },
+    {
+      "title": {
+        "en": "My Medu school services",
+        "fa": "سامانه‌های مدارس در مای‌مدیو"
+      },
+      "category": {
+        "en": "Public education · Rasta Novin Raya",
+        "fa": "آموزش عمومی · رستا نوین رایا"
+      },
+      "description": {
+        "en": "At Rasta Novin Raya, I worked on the interfaces school staff use to mark papers in Ghalam and manage final exams in Final. I also contributed to Namad, the Ministry of Education’s platform for student screening and support.",
+        "fa": "در تیم رستا نوین رایا روی رابط کاربری قلم برای تصحیح پاسخ‌برگ‌ها و فاینال برای مدیریت امتحانات نهایی کار کردم. در توسعهٔ فرانت‌اند نماد، سامانهٔ غربالگری و مراقبت اجتماعی دانش‌آموزان، هم مشارکت داشتم."
+      },
+      "role": "Frontend developer",
+      "year": "",
+      "tags": [
+        "Ghalam · قلم",
+        "Namad · نماد",
+        "Final · فاینال"
+      ],
+      "url": "https://my.medu.ir",
+      "links": [
+        { "label": "Namad portal", "href": "https://namad.medu.ir" }
+      ],
+      "cover": "/uploads/projects/my-medu.png",
+      "repo": "",
+      "hue": "#57839a"
+    }
+  ],
+  "toolbox": [
+    {
+      "title": {
+        "en": "Software",
+        "fa": "نرم‌افزار"
+      },
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Go",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Electron",
+        "Django",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": {
+        "en": "Infrastructure",
+        "fa": "زیرساخت"
+      },
+      "items": [
+        "Cisco",
+        "Fortinet",
+        "Juniper",
+        "Firewalls",
+        "Routing & Switching",
+        "Docker",
+        "Nginx"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Safenet",
+      "role": {
+        "en": "Security Specialist & Software Developer",
+        "fa": "متخصص امنیت و برنامه‌نویس"
+      },
+      "from": "2024",
+      "to": "2026",
+      "description": {
+        "en": "Developed network security software, including a vulnerability scanner for identifying weaknesses in networks.",
+        "fa": "روی توسعه نرم‌افزارهای امنیت شبکه، از جمله اسکنر شناسایی آسیب‌پذیری‌های شبکه، کار کردم."
+      }
+    },
+    {
+      "company": "Rasta Novin Raya",
+      "role": {
+        "en": "Front-End Developer",
+        "fa": "توسعه‌دهنده فرانت‌اند"
+      },
+      "from": "2023",
+      "to": "2024",
+      "description": {
+        "en": "Worked on the user interfaces for Ghalam, Namad and Final as part of the team developing software for Iran’s Ministry of Education.",
+        "fa": "به‌عنوان عضو تیم توسعه سامانه‌های وزارت آموزش و پرورش، روی رابط کاربری قلم، نماد و فاینال کار کردم."
+      }
+    }
+  ],
+  "testimonials": [],
+  "notes": {
+    "domain": "",
+    "colorPreference": "",
+    "extra": ""
+  },
+  "assets": {
+    "photo": "/uploads/photo.jpg",
+    "ogImage": "/uploads/ogImage.jpg",
+    "logo": "/uploads/logo.jpg",
+    "favicon": "/uploads/favicon.jpg"
+  }
+}
