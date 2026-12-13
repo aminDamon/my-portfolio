@@ -39,7 +39,9 @@
     }
   },
   "certifications": [],
-  "socials": {},
+  "socials": {
+    "github": "https://github.com/aminDamon"
+  },
   "services": [
     {
       "title": {
