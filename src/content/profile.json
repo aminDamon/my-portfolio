@@ -148,6 +148,35 @@
       "cover": "/uploads/projects/my-medu.png",
       "repo": "",
       "hue": "#57839a"
+    },
+    {
+      "title": {
+        "en": "Damonix",
+        "fa": "دامونیکس"
+      },
+      "category": {
+        "en": "AI developer tooling · Personal project",
+        "fa": "ابزار توسعه با هوش مصنوعی · پروژه شخصی"
+      },
+      "description": {
+        "en": "Damonix is a Windows desktop app that runs nine AI agents on your codebase from one prompt: a manager that routes work, and specialists for development, documentation, security review, SEO, QA, git operations and improvement proposals. A read-only reviewer approves or requests changes on every diff, and docs update automatically after reviewed changes. It runs on your own Claude Code or Codex login, with a fenced filesystem and optional budget-capped Goal Mode.",
+        "fa": "دامونیکس یک اپلیکیشن دسکتاپ ویندوزی است که با یک دستور، نُه ایجنت هوش مصنوعی را روی کد شما اجرا می‌کند: یک مدیر که کارها را هدایت می‌کند و متخصص‌هایی برای توسعه، مستندسازی، بررسی امنیتی، سئو، تست، عملیات گیت و پیشنهاد بهبود. یک ایجنت بازبین فقط‌خواندنی هر تغییر کد را تأیید یا رد می‌کند و مستندات پس از هر تغییر بررسی‌شده خودکار به‌روز می‌شود. این ابزار با حساب شخصی Claude Code یا Codex شما اجرا می‌شود و فایل‌سیستمی محدودشده و حالت هدف با سقف بودجه دارد."
+      },
+      "year": "2026",
+      "role": "Solo developer",
+      "tags": [
+        "AI agents",
+        "Windows desktop",
+        "Claude Code",
+        "Codex",
+        "Developer tools"
+      ],
+      "url": "https://damonix-site-beta.vercel.app/",
+      "links": [
+        { "label": "Website", "href": "https://damonix-site-beta.vercel.app/" }
+      ],
+      "repo": "",
+      "hue": "#7c5cff"
     }
   ],
   "toolbox": [
