@@ -1,17 +1,18 @@
-import { orbit } from "@/content/tools";
-import ToolPage from "../ToolPage";
+import { orbit, tools } from "@/content/tools";
+import Link from "next/link";
 import Studio from "./Studio";
 
-export const metadata = { title: "Orbit Loom — 3D light sculpture studio", description: orbit.description };
+export const metadata = { title: "Orbit Studio — 3D screenshot mockups", description: orbit.description };
 
 export default function Page() {
   return (
-    <ToolPage tool={orbit}>
-      <div className="mt-5 mb-7 flex flex-wrap items-center justify-between gap-3 text-bone/70">
-        <p>Weave light into a moving 3D sculpture. Save any frame as a print.</p>
-        <span className="font-mono text-xs tracking-widest">PNG / 2400 × 2400</span>
-      </div>
+    <>
       <Studio />
-    </ToolPage>
+      <nav aria-label="More tools" className="gutter mx-auto flex max-w-[1580px] flex-wrap gap-6 py-10">
+        {tools.filter(item => item !== orbit).map(item => (
+          <Link className="link-line text-bone/80 hover:text-accent" href={item.href} key={item.href}>{item.title} ↗</Link>
+        ))}
+      </nav>
+    </>
   );
 }

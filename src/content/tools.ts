@@ -21,8 +21,8 @@ export const uuid = {
 
 export const orbit = {
   href: "/tools/orbit",
-  title: "Orbit Loom",
-  description: "Sculpt moving threads of light in 3D and save a high-resolution print.",
+  title: "Orbit Studio",
+  description: "Lift details from a screenshot and export a 3D product shot or video.",
   icon: "orbit",
 };
 

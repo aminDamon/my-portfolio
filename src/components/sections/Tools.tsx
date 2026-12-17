@@ -6,10 +6,16 @@ import Reveal from "@/components/ui/Reveal";
 function Artwork({ icon }: { icon: string }) {
   return (
     <svg aria-hidden viewBox="-150 -90 300 180" className="w-full text-accent motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-105">
-      {icon === "orbit" && Array.from({ length: 24 }, (_, i) => (
-        <path key={i} d="M0 -72C66 -72 -17 91 -62 36S62 -19 62 36S-66 -72 0 -72Z"
-          fill="none" stroke="currentColor" transform={`rotate(${i - 12}) scale(${0.68 + i / 65})`}/>
-      ))}
+      {icon === "orbit" && <g transform="rotate(-16) skewX(12)">
+        {Array.from({ length: 9 }, (_, i) => (
+          <rect key={i} x={-82 + i * 2} y={-28 - i * 3} width="134" height="90" rx="8"
+            stroke="currentColor" fill="var(--color-ink-2)" opacity={0.3 + i * 0.085}/>
+        ))}
+        <path d="M-65 -36H67" stroke="currentColor"/>
+        <rect x="-28" y="-25" width="115" height="44" rx="7" fill="currentColor"/>
+        <circle cx="-6" cy="-3" r="10" fill="var(--color-ink)"/>
+        <path d="M15 -7H69M15 1H46" stroke="var(--color-ink)" strokeWidth="3"/>
+      </g>}
       {icon === "secret" && Array.from({ length: 24 }, (_, i) => (
         <path key={i} transform={`rotate(${i * 15})`} d="M-4 -18L-6 -70L5 -70L4 -18Z" fill="currentColor" opacity={0.45 + i / 44}/>
       ))}
