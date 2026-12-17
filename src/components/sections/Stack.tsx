@@ -8,7 +8,7 @@ export default function Stack({ dict }: { dict: Dictionary }) {
 
   return (
     <section id="stack" className="gutter relative py-[clamp(5rem,12vw,10rem)]">
-      <SectionLabel index="06" label={stack.label} />
+      <SectionLabel index="07" label={stack.label} />
       <SplitReveal
         as="h2"
         text={stack.title}

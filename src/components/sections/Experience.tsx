@@ -49,7 +49,7 @@ export default function Experience({ dict }: { dict: Dictionary }) {
 
   return (
     <section id="experience" className="gutter relative py-[clamp(6rem,14vw,12rem)]">
-      <SectionLabel index="04" label={experience.label} />
+      <SectionLabel index="05" label={experience.label} />
       <SplitReveal
         as="h2"
         text={experience.title}

@@ -33,7 +33,7 @@ export default function Process({ dict }: { dict: Dictionary }) {
 
   return (
     <section ref={root} id="process" className="gutter relative py-[clamp(6rem,14vw,12rem)]">
-      <SectionLabel index="05" label={process.label} />
+      <SectionLabel index="06" label={process.label} />
       <SplitReveal
         as="h2"
         text={process.title}

@@ -20,10 +20,10 @@ export default function Home() {
       <About dict={site} />
       <Services dict={site} />
       <Work dict={site} />
+      <Tools />
       <Experience dict={site} />
       <Process dict={site} />
       <Stack dict={site} />
-      <Tools />
       <Contact dict={site} />
     </main>
   );

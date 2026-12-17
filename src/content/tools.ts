@@ -26,4 +26,11 @@ export const orbit = {
   icon: "orbit",
 };
 
-export const tools = [generator, hash, uuid, orbit];
+export const snake = {
+  href: "/tools/snake",
+  title: "Grid Bite",
+  description: "Play Snake on an 18 × 18 grid. Chase the fruit and beat your best score.",
+  icon: "snake",
+};
+
+export const tools = [generator, hash, uuid, orbit, snake];
