@@ -1,0 +1,22 @@
+export const generator = {
+  href: "/tools/generator",
+  title: "Secret generator",
+  description: "Create random tokens, secret keys and passwords with custom rules.",
+  icon: "secret",
+};
+
+export const hash = {
+  href: "/tools/hash",
+  title: "Hash checker",
+  description: "Hash text or files and compare checksums without uploading your data.",
+  icon: "hash",
+};
+
+export const uuid = {
+  href: "/tools/uuid",
+  title: "UUID generator",
+  description: "Generate up to 100 UUIDs at once and copy them as a list or JSON.",
+  icon: "uuid",
+};
+
+export const tools = [generator, hash, uuid];

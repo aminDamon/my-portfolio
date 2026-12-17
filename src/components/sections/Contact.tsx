@@ -64,7 +64,7 @@ export default function Contact({ dict }: { dict: Dictionary }) {
   return (
     <section id="contact" className="relative overflow-hidden pt-[clamp(6rem,14vw,12rem)]">
       <div className="gutter">
-        <SectionLabel index="07" label={contact.label} />
+        <SectionLabel index="08" label={contact.label} />
 
         <SplitReveal
           as="h2"

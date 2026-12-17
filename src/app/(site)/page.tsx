@@ -7,6 +7,7 @@ import Process from "@/components/sections/Process";
 import Services from "@/components/sections/Services";
 import Stack from "@/components/sections/Stack";
 import Work from "@/components/sections/Work";
+import Tools from "@/components/sections/Tools";
 import Marquee from "@/components/ui/Marquee";
 
 export default function Home() {
@@ -22,6 +23,7 @@ export default function Home() {
       <Experience dict={site} />
       <Process dict={site} />
       <Stack dict={site} />
+      <Tools />
       <Contact dict={site} />
     </main>
   );

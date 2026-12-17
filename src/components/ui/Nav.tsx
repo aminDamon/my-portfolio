@@ -84,7 +84,7 @@ export default function Nav({ brand, nav }: NavProps) {
             <span className="text-accent">.</span>
           </a>
 
-          <nav className="hidden items-center gap-9 md:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-4 md:flex lg:gap-9" aria-label="Primary">
             {nav.links.map((link) => (
               <a
                 key={link.id}

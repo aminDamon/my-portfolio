@@ -15,6 +15,7 @@ const en: Dictionary = {
       { id: "work", label: "Work" },
       { id: "experience", label: "Experience" },
       { id: "process", label: "Process" },
+      { id: "tools", label: "Tools" },
       { id: "contact", label: "Contact" },
     ],
     cta: "Let's talk",
