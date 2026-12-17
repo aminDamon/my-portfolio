@@ -19,4 +19,11 @@ export const uuid = {
   icon: "uuid",
 };
 
-export const tools = [generator, hash, uuid];
+export const orbit = {
+  href: "/tools/orbit",
+  title: "Orbit Loom",
+  description: "Sculpt moving threads of light in 3D and save a high-resolution print.",
+  icon: "orbit",
+};
+
+export const tools = [generator, hash, uuid, orbit];
