@@ -151,6 +151,36 @@
     },
     {
       "title": {
+        "en": "Hamlancer",
+        "fa": "هملنسر"
+      },
+      "category": {
+        "en": "AI services marketplace · Startup",
+        "fa": "بازار خدمات هوش مصنوعی · استارتاپ"
+      },
+      "description": {
+        "en": "Hamlancer is a Persian marketplace for AI services. Clients post a request and reserve its budget, a provider accepts it, and both work in a shared room with live chat, private file delivery, revisions and approval. Built with Next.js, NestJS and PostgreSQL.",
+        "fa": "هملنسر بازار فارسی خدمات هوش مصنوعی است. کارفرما درخواست ثبت می‌کند و بودجه‌اش رزرو می‌شود، مجری آن را می‌پذیرد و هر دو در اتاق همکاری با گفت‌وگوی لحظه‌ای، تحویل خصوصی فایل، اصلاح و تأیید کار می‌کنند. با Next.js و NestJS و PostgreSQL ساخته شده است."
+      },
+      "year": "2026",
+      "role": "Founder & developer",
+      "tags": [
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "Docker"
+      ],
+      "url": "https://hamlancer.ir",
+      "links": [
+        { "label": "Website", "href": "https://hamlancer.ir" }
+      ],
+      "repo": "",
+      "hue": "#8fa8d8",
+      "cover": "/uploads/projects/hamlancer-cover.png"
+    },
+    {
+      "title": {
         "en": "Damonix",
         "fa": "دامونیکس"
       },
@@ -222,7 +252,7 @@
         "en": "Security Specialist & Software Developer",
         "fa": "متخصص امنیت و برنامه‌نویس"
       },
-      "from": "2024",
+      "from": "2025",
       "to": "2026",
       "description": {
         "en": "Developed network security software, including a vulnerability scanner for identifying weaknesses in networks.",
