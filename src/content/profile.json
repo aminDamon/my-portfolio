@@ -177,7 +177,7 @@
       ],
       "repo": "",
       "hue": "#8fa8d8",
-      "cover": "/uploads/projects/hamlancer-cover.png"
+      "cover": "/uploads/projects/hamlancer-logo.png"
     },
     {
       "title": {
@@ -275,7 +275,7 @@
   ],
   "testimonials": [],
   "notes": {
-    "domain": "",
+    "domain": "https://amin-hadi.vercel.app",
     "colorPreference": "",
     "extra": ""
   },
