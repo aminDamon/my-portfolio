@@ -50,4 +50,4 @@ The rate limit is kept in memory per server instance, so it is best effort. Mess
 ## Checks
 
 - 2026-12-28, local production build: the 200 (honeypot), 400, 403 and 503 responses were checked, and a message sent from the form arrived in Telegram.
-- Production: not deployed yet.
+- 2026-12-28, production: deployed (commit `4b2a4e2`), the form is on the page and the route answers 400 to an empty body. Delivery from the live site has not been tested yet.
