@@ -154,6 +154,17 @@ const en: Dictionary = {
     backToTop: "Back to top",
     rights: "All rights reserved.",
     built: "Designed & built by Amin Hadi",
+    form: {
+      title: "Or send a message here",
+      name: "Your name",
+      reach: "Email or Telegram ID",
+      message: "Your message",
+      send: "Send message",
+      sending: "Sending…",
+      sent: "Message sent. Thank you.",
+      limited: "Too many messages. Please try again in a few minutes.",
+      failed: "The message was not sent. Please email me instead.",
+    },
   },
 };
 

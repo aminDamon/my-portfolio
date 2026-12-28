@@ -111,5 +111,6 @@ export interface Dictionary {
     backToTop: string;
     rights: string;
     built: string;
+    form: Record<"title" | "name" | "reach" | "message" | "send" | "sending" | "sent" | "limited" | "failed", string>;
   };
 }

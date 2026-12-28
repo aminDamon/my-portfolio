@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp, ArrowUpRight, Copy, Github, Linkedin, Send, Instagram, Link as LinkIcon } from "lucide-react";
 import type { Dictionary } from "@/content/types";
+import ContactForm from "@/components/sections/ContactForm";
 import { scrollToTarget } from "@/lib/lenis";
 import Magnetic from "@/components/ui/Magnetic";
 import Marquee from "@/components/ui/Marquee";
@@ -126,6 +127,8 @@ export default function Contact({ dict }: { dict: Dictionary }) {
             )}
           </div>
         )}
+
+        <ContactForm copy={contact.form} />
 
         {socials.length > 0 && (
           <ul className="mt-12 flex flex-wrap gap-4">
